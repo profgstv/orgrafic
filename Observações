@@ -1,0 +1,9 @@
+Dependências para o programa:
+python
+pyqt5
+
+Próximas implementações:
+
+- Possibilitar o registro de múltiplas unidades do mesmo livro
+- Acrescentar o registro de aluno, data de empréstimo e data de devolução
+- Criar pacotes de instalação do aplicativo (Linux, macOs e Windows)
